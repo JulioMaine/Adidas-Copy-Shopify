@@ -1,0 +1,77 @@
+{{ 'carrusel-tab.css' | asset_url | stylesheet_tag }}
+
+
+<tabs-container>
+
+  <section class="tabs-titles">
+      {%- for  block in section.blocks -%}
+        {%- if block.settings.tab-title != blank -%}       
+            <tab-title 
+              class="tab-title" 
+              index="{{ forloop.index }}"
+              {%- if forloop.first -%}
+                active
+              {%- endif -%}
+            >
+                {{ block.settings.tab-title }}
+            </tab-title>
+        {%- endif -%}
+      {%- endfor -%}
+  </section>
+  
+  <section class="tabs-content">
+      {%- for  block in section.blocks -%}
+          {%- if block.settings.tab-collection != blank -%}       
+              <tab-content
+                 class="tab-content"
+                  index="{{ forloop.index }}"
+                  {%- if forloop.first -%}
+                    active
+                  {%- endif -%}
+                >
+                  {{ block.settings.tab-collection.title }}
+            </tab-content>
+          {%- endif -%}
+        {%- endfor -%}
+  </section>
+</tabs-container>
+
+
+
+
+{% schema %}
+  {
+    "name": "Carrusel-tab",
+    "tag": "section",
+    "class": "carrusel-tab-container",
+    "settings": [
+      
+    ],
+    "presets": [
+      {
+        "name": "Carrusel-tab",
+        "settings": {
+        }
+      }
+    ],
+    "blocks": [
+        {
+        "type": "carrusel-tab",
+        "name": "Carrusel Tab",
+        "settings": [
+            {
+              "type": "text",
+              "id": "tab-title",
+              "label": "title"
+            },
+            {
+              "type": "collection",
+              "id": "tab-collection",
+              "label": "Tab Collection"
+            },
+
+        ]
+        }
+    ]
+  }
+{% endschema %}

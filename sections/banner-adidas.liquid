@@ -1,0 +1,157 @@
+{{ 'adidas-banner.css' | asset_url | stylesheet_tag    }}
+
+{{ section.settings.main_image | image_url: width: 1440 | image_tag: width: 1440, widths: '300, 400, 500, 750, 1040, 1440',
+  class:"adidas-banner-img", alt:"adidas baner img"
+  
+}}
+
+<article class="adidas-banner-content 
+  {{ section.settings.vertical-align }} 
+  {{ section.settings.horizontal-align }}">
+
+   {%- if section.settings.title != blank -%}
+    <h1>{{ section.settings.title }}</h1>
+  {%- endif -%} 
+  {%- if section.settings.subtitule != blank -%}
+    <p>{{ section.settings.subtitule }}</p>
+  {%- endif -%} 
+
+  <div class="adidas-container-buttons">
+    {%- if section.settings.cta-text-1 != blank -%}
+      <a href="{{ section.settings.cta-url-1 }}">
+        {{ section.settings.cta-text-1 }}
+      </a>      
+    {%- endif -%}
+
+    {%- if section.settings.cta-text-2 != blank -%}
+      <a href="{{ section.settings.cta-url-2 }}">
+        {{ section.settings.cta-text-2 }}
+      </a>      
+    {%- endif -%}
+
+    {%- if section.settings.cta-text-3 != blank -%}
+      <a href="{{ section.settings.cta-url-3 }}">
+        {{ section.settings.cta-text-3 }}
+      </a>      
+    {%- endif -%}
+  </div>
+
+</article>
+
+
+{% schema %}
+  {
+    "name": "Adidas banner",
+    "tag": "section",
+    "class": "adidas-banner-section",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "main_image",
+        "label": "Main image Banner"
+      }, 
+      {
+        "type": "text",
+        "id": "title",
+        "label": "banner title",
+        "default": "Handball Spezial",
+      },
+      {
+        "type": "textarea",
+        "id": "subtitule",
+        "label": "banner subtitule",
+        "default": "A symbol of street fashion",
+      },
+      {
+        "type": "header",
+        "content": "banner buttons setting",
+      },
+      {
+        "type": "url",
+        "id": "cta-url-1",
+        "label": "button link 1"
+      },
+      {
+        "type": "text",
+        "id": "cta-text-1",
+        "label": "button text 1",
+        "default": "Shop All"
+      },
+      {
+        "type": "url",
+        "id": "cta-url-2",
+        "label": "button link 2"
+      },
+      {
+        "type": "text",
+        "id": "cta-text-2",
+        "label": "button text 2",
+        "default": "Shop All"
+      },
+      {
+        "type": "url",
+        "id": "cta-url-3",
+        "label": "button link 3"
+      },
+      {
+        "type": "text",
+        "id": "cta-text-3",
+        "label": "button text 3",
+        "default": "Shop All"
+      },
+      {
+        "type": "header",
+        "content": "Content Position",
+      },
+      {
+        "type": "select",
+        "id": "vertical-align",
+        "label": "Vertical Align",
+        "options": [
+          {
+            "value": "top",
+            "label": "Top"
+          },
+          {
+            "value": "medium",
+            "label": "Medium"
+          },
+          {
+            "value": "bottom",
+            "label": "Bottom"
+          }
+        ],
+        "default": "bottom"
+      },
+      {
+        "type": "select",
+        "id": "horizontal-align",
+        "label": "Horizontal Align",
+        "options": [
+          {
+            "value": "left",
+            "label": "Left"
+          },
+          {
+            "value": "center",
+            "label": "Center"
+          },
+          {
+            "value": "right",
+            "label": "Right"
+          }
+        ],
+        "default": "left"
+      },
+      
+
+    ],
+    "presets": [
+      {
+        "name": "Adidas banner",
+        "settings": {
+        }
+      }
+    ]
+  }
+{% endschema %}

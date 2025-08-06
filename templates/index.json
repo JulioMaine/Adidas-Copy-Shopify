@@ -1,0 +1,60 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner_adidas_8eTRXz": {
+      "type": "banner-adidas",
+      "name": "Adidas banner",
+      "settings": {
+        "main_image": "shopify://shop_images/5921386_SPEZIAL_Masthead_DT_2880x1200_1_744237bd02.jpg",
+        "title": "Handball Spezial",
+        "subtitule": "A symbol of street fashion",
+        "cta-url-1": "",
+        "cta-text-1": "Shop All",
+        "cta-url-2": "",
+        "cta-text-2": "Shop All",
+        "cta-url-3": "",
+        "cta-text-3": "Shop All"
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "settings": {
+        "collection": "all",
+        "products_to_show": 8,
+        "title": "Featured products",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "banner_adidas_8eTRXz",
+    "featured_collection"
+  ]
+}

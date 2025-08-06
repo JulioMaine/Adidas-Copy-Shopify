@@ -1,0 +1,8 @@
+.tabs-content .tab-content{
+    display: none;
+
+}
+
+.tabs-content .tab-content[active]{
+    display: block;
+}
